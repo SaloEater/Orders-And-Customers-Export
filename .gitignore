@@ -1,0 +1,10 @@
+.env
+.env.local
+.venv/
+.idea/
+__pycache__/
+backups/
+probe_out/
+*.xlsx
+run.log
+doc_dumps/
